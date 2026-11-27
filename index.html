@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siddhartha Varma Nampally · Data Engineer</title>
+<meta name="description" content="Data Engineer with 4+ years building scalable ETL/ELT pipelines on Azure and AWS. Interactive portfolio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f1a'/%3E%3Cpath d='M6 22l7-8 5 4 8-10' stroke='%2322d3ee' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="dot"></span>SVN</a>
+  <nav>
+    <a href="#impact">Impact</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#journey">Journey</a>
+    <a href="#stack">Stack</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact" class="cta">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Data Engineer · Azure &amp; AWS</p>
+    <h1>Siddhartha Varma<br><span class="grad">Nampally</span></h1>
+    <p class="lead">I turn raw, messy data into fast, trusted, analytics-ready pipelines.</p>
+    <div class="hero-stats">
+      <div class="stat"><b data-count="4" data-suffix="+">0</b><span>years engineering</span></div>
+      <div class="stat"><b data-count="35" data-suffix="%">0</b><span>lower pipeline latency</span></div>
+      <div class="stat"><b data-count="40" data-suffix="%">0</b><span>better report accuracy</span></div>
+      <div class="stat"><b data-count="15" data-suffix="%">0</b><span>lower cloud compute costs</span></div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn primary" href="#impact">Explore the impact</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <div class="core" id="core" role="img" aria-label="Interactive sphere of the tools I use. Drag to spin, hover or tap a node."><canvas id="coreCanvas"></canvas><span class="core-hint">DRAG TO SPIN · HOVER A NODE</span><div class="core-card" id="coreCard"><i></i><b id="coreName"></b><span id="coreMeta"></span></div></div>
+  <a class="scroll-hint" href="#impact" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- IMPACT DASHBOARD -->
+<section id="impact" class="section">
+  <div class="head reveal">
+    <p class="eyebrow">Measurable impact</p>
+    <h2>Results, not responsibilities</h2>
+    <p class="sub">Every figure comes straight from my work history. Filter by where it was delivered.</p>
+  </div>
+
+  <div class="pm reveal" id="pm">
+    <div class="pm-top">
+      <div class="chips" id="impactChips" role="group" aria-label="Filter results">
+        <button class="chip active" data-f="all">All</button>
+        <button class="chip" data-f="walmart">Walmart</button>
+        <button class="chip" data-f="digi">Digi Yoda</button>
+        <button class="chip" data-f="proj">Projects</button>
+      </div>
+      <div class="pm-ctrl">
+        <span class="pm-count" id="pmCount">01 / 09</span>
+        <button class="pm-btn" id="pmPrev" aria-label="Previous result"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="pm-btn" id="pmPlay" aria-label="Pause autoplay"><svg viewBox="0 0 24 24" id="pmPlayIco"><path d="M9 6v12M15 6v12"/></svg></button>
+        <button class="pm-btn" id="pmNext" aria-label="Next result"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="pm-stage" id="pmStage" tabindex="0" aria-label="Animated result. Use arrow keys to change.">
+      <div class="pm-glow" id="pmGlow"></div>
+      <canvas id="pmCanvas" aria-hidden="true"></canvas>
+      <span class="pm-hint">Move through the particles · click to skip</span>
+      <div class="pm-info" id="pmInfo" aria-live="polite">
+        <span class="pm-tag" id="pmTag"></span>
+        <h3 id="pmTitle"></h3>
+        <p id="pmText"></p>
+      </div>
+    </div>
+    <div class="pm-nav" id="pmNav"></div>
+  </div></section>
+
+<!-- PIPELINE EXPLORER -->
+<section id="pipeline" class="section alt">
+  <div class="head reveal">
+    <p class="eyebrow">How I build</p>
+    <h2>The pipeline, end to end</h2>
+    <p class="sub">Pick a cloud, then click a stage to see what I do there.</p>
+  </div>
+
+  <div class="pm fx reveal" id="fx">
+    <div class="pm-top">
+      <div class="chips" id="cloudChips" role="group" aria-label="Choose cloud">
+        <button class="chip active" data-c="azure">Azure</button>
+        <button class="chip" data-c="aws">AWS</button>
+      </div>
+      <div class="pm-ctrl">
+        <span class="pm-count" id="fxCount">01 / 06</span>
+        <button class="pm-btn" id="fxPrev" aria-label="Previous stage"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="pm-btn" id="fxPlay" aria-label="Pause tour"><svg viewBox="0 0 24 24" id="fxPlayIco"><path d="M9 6v12M15 6v12"/></svg></button>
+        <button class="pm-btn" id="fxNext" aria-label="Next stage"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="fx-stage" id="fxStage" tabindex="0" aria-label="3D data pipeline. Use arrow keys to move between stages.">
+      <canvas id="fxCanvas" aria-hidden="true"></canvas>
+      <span class="pm-hint">Hover or click a station</span>
+    </div>
+    <div class="fx-info" id="fxInfo" aria-live="polite">
+      <i class="fx-prog" id="fxProg"></i>
+      <div class="fx-l"><span class="pm-tag" id="fxTag"></span><h3 id="fxTitle"></h3><p id="fxText"></p></div>
+      <div class="fx-tags" id="fxTags"></div>
+    </div>
+  </div>
+  <div class="medallion reveal">
+    <div class="card-title">Medallion Architecture <small>raw → trusted → analytics-ready</small></div>
+    <div class="med-row">
+      <div class="med bronze" data-i="0"><b>Bronze</b><span>Raw ingestion</span><i>APIs · CSV · JSON</i></div>
+      <div class="med-arrow">→</div>
+      <div class="med silver" data-i="1"><b>Silver</b><span>Validated &amp; modeled</span><i>Schema enforcement · reconciliation</i></div>
+      <div class="med-arrow">→</div>
+      <div class="med gold" data-i="2"><b>Gold</b><span>Analytics-ready</span><i>Power BI · KPI reporting</i></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="section">
+  <div class="head reveal">
+    <p class="eyebrow">Career timeline</p>
+    <h2>From engineering degree to enterprise data</h2>
+    <p class="sub">Scroll to travel from 2016 to today.</p>
+  </div>
+  <div class="vt" id="vt" aria-label="Career and education timeline">
+    <div class="vt-spine" aria-hidden="true"><div class="vt-fill" id="vtFill"></div></div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section id="stack" class="section alt">
+  <div class="head reveal">
+    <p class="eyebrow">Toolbox in action</p>
+    <h2>Where each tool was used</h2>
+    <p class="sub">Push the bubbles, drag and throw them, or pick a role to pull its tools to the center.</p>
+  </div>
+  <div class="pm bb reveal" id="bb">
+    <div class="pm-top">
+      <div class="chips" id="bbChips"><button class="chip active" data-m="all">All tools</button><button class="chip" data-m="r0">Walmart</button><button class="chip" data-m="r1">Digi Yoda</button><button class="chip" data-m="r2">Projects</button></div>
+      <div class="pm-ctrl"><span class="pm-count" id="bbCount">27 TOOLS</span><button class="pm-btn" id="bbPlay" aria-label="Pause autoplay"><svg viewBox="0 0 24 24" id="bbPlayIco"><path d="M9 6v12M15 6v12"/></svg></button></div>
+    </div>
+    <div class="bb-stage" id="bbStage" tabindex="0" aria-label="Interactive tool bubbles. Use the arrow keys to switch roles."><canvas id="bbCanvas"></canvas><span class="pm-hint">DRAG · THROW · CLICK</span></div>
+    <div class="bb-info" id="bbInfo">
+      <div class="bb-l"><span class="pm-tag" id="bbTag"></span><h3 id="bbTitle"></h3><p id="bbText"></p></div>
+      <div class="bb-legend" id="bbLegend" aria-label="Filter by category"></div>
+    </div>
+    <ul class="sr-only" id="bbList"></ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="head reveal">
+    <p class="eyebrow">Selected projects</p>
+    <h2>Built to run in production</h2>
+    <p class="sub">Each project runs live. Hover the system, click to stress it, and watch it hold up.</p>
+  </div>
+  <div class="pm mc reveal" id="mc">
+    <div class="pm-top">
+      <div class="chips" id="mcChips"><button class="chip active" data-i="0">01 · Sales platform</button><button class="chip" data-i="1">02 · Streaming</button><button class="chip" data-i="2">03 · Cost tuning</button></div>
+      <div class="pm-ctrl">
+        <span class="pm-count" id="mcCount">01 / 03</span>
+        <button class="pm-btn" id="mcPrev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="pm-btn" id="mcPlay" aria-label="Pause autoplay"><svg viewBox="0 0 24 24" id="mcPlayIco"><path d="M9 6v12M15 6v12"/></svg></button>
+        <button class="pm-btn" id="mcNext" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="mc-stage" id="mcStage" tabindex="0" aria-label="Live project simulation. Click to stress the system, arrow keys to switch projects."><canvas id="mcCanvas"></canvas><span class="mc-live"><i></i>LIVE</span><span class="pm-hint" id="mcHint"></span></div>
+    <div class="mc-info" id="mcInfo">
+      <div class="fx-prog" id="mcProg"></div>
+      <div class="mc-l"><span class="pm-tag" id="mcTag"></span><h3 id="mcTitle"></h3><p id="mcText"></p><div class="mc-tags" id="mcTags"></div></div>
+      <div class="mc-metric"><b id="mcMetric"></b><span id="mcMl"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="head reveal">
+    <p class="eyebrow">Let's talk</p>
+    <h2>Have a data problem worth solving?</h2>
+    <p class="sub">Denton, TX · Open to data engineering roles</p>
+  </div>
+  <div class="contact-links reveal">
+    <a class="btn primary" href="mailto:siddharthavarmanampally6@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/siddharthavarmanampally/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/nampallysiddhartha" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="tel:+19408433475">+1 (940) 843-3475</a>
+  </div>
+  <div class="edu reveal">
+    <div><b>M.S. Business Analytics</b><span>University of North Texas · 2022 – 2024</span></div>
+    <div><b>B.E. Electronics &amp; Communication</b><span>Vaagdevi College of Engineering · 2016 – 2020</span></div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Siddhartha Varma Nampally</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>
+

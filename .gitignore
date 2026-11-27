@@ -1,0 +1,36 @@
+# Local tooling / editor settings
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Dependencies and build output (if a toolchain is added later)
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# Logs and temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+*.tmp
+*.swp
+*~
+
+# Secrets and environment
+.env
+.env.*
+*.pem
+*.key
+
+# Resume source files (keep private documents out of the public repo)
+*.docx
+*.pdf
